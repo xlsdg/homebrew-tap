@@ -1,6 +1,6 @@
 cask "flower-password" do
-  version "1.2.30"
-  sha256 "45066cc90aae9e6ce1b3a5e41c3c14de508d87ca1c8dfe5b0ad7b35fefb00538"
+  version "1.2.31"
+  sha256 "e797555851c0c09e9a70ebb5829e67b82ac257209a31cd17ac14b0cdb6598c24"
 
   url "https://github.com/xlsdg/flower-password-swift/releases/download/v#{version}/FlowerPassword-#{version}.zip"
   name "FlowerPassword"
